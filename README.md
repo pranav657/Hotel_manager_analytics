@@ -32,7 +32,6 @@ The dashboard dynamically updates when records are added, edited, or deleted.
 | Streamlit | Dashboard development |
 | Pandas | Data manipulation |
 | Plotly / Matplotlib | Data visualization (depending on implementation) |
-| JSON | Data storage (if used in the project) |
 
 ## 📸 Dashboard Screenshots
 
