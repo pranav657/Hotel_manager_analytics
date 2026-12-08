@@ -39,19 +39,13 @@ The dashboard dynamically updates when records are added, edited, or deleted.
 Add your actual application screenshots to the `screenshots` folder. The image links below assume these filenames; change them if your filenames differ.
 
 ### 1. Main Dashboard
-![Main Dashboard](screenshots/dashboard.png)
+![Main Dashboard](screenshots/Dashboard.png)
 
-### 2. Room Management
-![Room Management](screenshots/room-management.png)
+### 2. Hotel Performance Dashboard
+![Room Management](screenshots/Hotel_Performance_Dashboard.png)
 
-### 3. Guest Management
-![Guest Management](screenshots/guest-management.png)
-
-### 4. Revenue Analytics
-![Revenue Analytics](screenshots/revenue-analytics.png)
-
-### 5. Order History
-![Order History](screenshots/order-history.png)
+### 3. Revenue Analytics
+![Revenue Analytics](screenshots/revenue_analytics.png)
 
 ## 📂 Project Structure
 
