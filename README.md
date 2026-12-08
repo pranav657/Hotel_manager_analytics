@@ -47,6 +47,7 @@ Add your actual application screenshots to the `screenshots` folder. The image l
 <p align="center">
 <img src="screenshots/Dashboard.png" width="600">
 </p>
+
 ### 3. Booking History 
 <p align="center">
 <img src="screenshots/Booking_History.png" width="600">
@@ -66,11 +67,10 @@ hotel-management-analytics/
 ├── hotel_data.json
 ├── README.md
 └── screenshots/
-    ├── dashboard.png
-    ├── room-management.png
-    ├── guest-management.png
-    ├── revenue-analytics.png
-    └── order-history.png
+    ├── Booking_History
+    ├── Dashboard.png
+    ├── Hotel_Performance_Dashboard.png
+    ├── revenue_analytics.png
 ```
 
 *Note: Adjust the example filenames and folder structure to match your actual project.*
