@@ -1,4 +1,4 @@
-<img width="1365" height="685" alt="Booking_History" src="https://github.com/user-attachments/assets/882409fe-16ef-4c7e-b806-86e341dd1e83" /># 🏨 Hotel Management Analytics Dashboard
+# 🏨 Hotel Management Analytics Dashboard
 
 An interactive Hotel Management Analytics Dashboard developed using **Python and Streamlit** to simplify hotel operations, manage guest information, monitor room availability, and analyze revenue performance.
 
@@ -39,17 +39,23 @@ The dashboard dynamically updates when records are added, edited, or deleted.
 Add your actual application screenshots to the `screenshots` folder. The image links below assume these filenames; change them if your filenames differ.
 
 ### 1. Main Dashboard
-![Main Dashboard](screenshots/Dashboard.png)
+<p align="center">
+<img src="screenshots/Hotel_Performance_Dashboard.png" width="600">
+</p>
 
 ### 2. Hotel Performance Dashboard
-![Room Management](screenshots/Hotel_Performance_Dashboard.png)
-
+<p align="center">
+<img src="screenshots/Dashboard.png" width="600">
+</p>
 ### 3. Booking History 
-![Booking History](screenshots/Booking_History.png)
+<p align="center">
+<img src="screenshots/Booking_History.png" width="600">
+</p>
 
 ### 4. Revenue Analytics
-![Revenue Analytics](screenshots/revenue_analytics.png)
-
+<p align="center">
+<img src="screenshots/revenue_analytics.png" width="600">
+</p>
 
 ## 📂 Project Structure
 
